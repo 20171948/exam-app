@@ -1,14 +1,14 @@
 import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
 import { HomeComponent } from './comp/home/home.component';
-import { ProfileComponent } from './comp/userprofile/userprofile.component';
+import { UserprofileComponent } from './comp/userprofile/userprofile.component';
 import { RegisterComponent } from './comp/register/register.component';
 export const routes: Routes = [
   { path: '',
     component: HomeComponent 
 },
   { path: 'profile',
-    component: ProfileComponent 
+    component: UserprofileComponent 
 },
   { path: 'register',
     component: RegisterComponent 

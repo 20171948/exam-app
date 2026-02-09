@@ -1,13 +1,6 @@
+import { CommonModule } from '@angular/common';
 import { Component } from '@angular/core';
 
-@Component({
-  selector: 'app-userprofile',
-  imports: [],
-  templateUrl: './userprofile.component.html',
-  styleUrl: './userprofile.component.css'
-})
-export class UserprofileComponent {
-}
 interface UserProfile {
   name: string;
   email: string;
@@ -15,8 +8,13 @@ interface UserProfile {
   location: string;
   bio: string;
 }
-
-export class ProfileComponent {
+@Component({
+  selector: 'app-userprofile',
+  imports: [CommonModule],
+  templateUrl: './userprofile.component.html',
+  styleUrl: './userprofile.component.css'
+})
+export class UserprofileComponent {
   user: UserProfile = {
     name: 'Jonald',
     email: '20171948@s.ubaguio.edu',
