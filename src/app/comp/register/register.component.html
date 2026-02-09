@@ -1,0 +1,29 @@
+<h2>Registration Form</h2>
+
+<form #form="ngForm">
+  <input type="text" name="firstName" ngModel placeholder="First Name" /><br />
+  <input type="text" name="lastName" ngModel placeholder="Last Name" /><br />
+  <input type="email" name="email" ngModel placeholder="Email" /><br />
+  <input type="password" name="password" ngModel placeholder="Password" /><br />
+  <input type="number" name="age" ngModel placeholder="Age" /><br />
+  <input type="date" name="dob" ngModel /><br />
+
+  <select name="country" ngModel>
+    <option value="">Select Country</option>
+    <option>Philippines</option>
+    <option>Canada</option>
+  </select><br />
+
+  <label>
+    <input type="radio" name="accountType" value="student" ngModel /> Student
+  </label>
+  <label>
+    <input type="radio" name="accountType" value="admin" ngModel /> Admin
+  </label><br />
+
+  <label>
+    <input type="checkbox" name="terms" ngModel /> Agree to terms
+  </label><br /><br />
+
+  <button type="submit">Submit</button>
+</form>
