@@ -13,9 +13,6 @@ export const routes: Routes = [
   { path: 'register',
     component: RegisterComponent 
 },
-  { path: '**',
-    redirectTo: ''
-}
 ];
 
 @NgModule({
@@ -23,3 +20,5 @@ export const routes: Routes = [
   exports: [RouterModule]
 })
 export class AppRoutingModule {}
+
+
